@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-11-27T14:20:34Z",
+  "generated_at_utc": "2026-11-28T14:20:14Z",
   "status": "PASSED_AUTONOMOUS_RSI_ADVERSARIAL_MULTI_AGENT_MARKET_COMMAND_CENTER_PROOF",
   "proved": true,
   "proof_type": "fully autonomous recursive self-improvement adversarial large-scale multi-agent market-command-center proof",
   "workflow": "adversarial large-scale agentic coordination for profitable market-capture portfolio selection, resource allocation, risk control, and compounding business strategy",
   "receipts": {
-    "generated_at_utc": "2026-11-27T14:20:34Z",
+    "generated_at_utc": "2026-11-28T14:20:14Z",
     "repository": "MontrealAI/skillos",
-    "commit_sha": "180762bec5ebd58c3c67b6bc9e4e0cd862896e14",
+    "commit_sha": "55af49cb5024819a0e30a17369b2d7700557a194",
     "ref_name": "main",
     "workflow": "Autonomous RSI Adversarial Multi-Agent Market Command Center Proof",
-    "run_id": "46015009251",
-    "run_number": "187",
+    "run_id": "46154112110",
+    "run_number": "188",
     "run_attempt": "1",
-    "run_url": "https://github.com/MontrealAI/skillos/actions/runs/46015009251",
+    "run_url": "https://github.com/MontrealAI/skillos/actions/runs/46154112110",
     "benchmark_seed": 20260530
   },
   "agent_system": {

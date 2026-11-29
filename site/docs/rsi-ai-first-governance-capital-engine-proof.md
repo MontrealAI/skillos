@@ -1,7 +1,7 @@
 # Autonomous RSI AI-First Governance Capital Engine Proof
 
 **Version:** v9.0
-**Run timestamp:** 2026-11-29T00:46:45Z
+**Run timestamp:** 2026-11-29T08:27:08Z
 **Proof status:** PASSED
 
 ## What this proves

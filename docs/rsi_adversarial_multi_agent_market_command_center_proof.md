@@ -9,9 +9,9 @@ Adversarial large-scale agentic coordination for profitable market-capture portf
 ## Proof receipts
 
 - Repository: `MontrealAI/skillos`
-- Commit SHA: `81ce3bc5323ed1520953a0a323bfa240447dea52`
-- GitHub Actions run: `https://github.com/MontrealAI/skillos/actions/runs/46272221570`
-- Generated at: `2026-11-29T14:20:31Z`
+- Commit SHA: `07fbec796fc73e2309566c461922860dda2fd05a`
+- GitHub Actions run: `https://github.com/MontrealAI/skillos/actions/runs/46438224386`
+- Generated at: `2026-11-30T14:22:42Z`
 - Benchmark seed: `20260530`
 
 ## Why this matters

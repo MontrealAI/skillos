@@ -1,8 +1,8 @@
 # Proof Gradient · Goal-Plan-Skill Alignment Lattice
 
 **Status:** PASSED  
-**Generated:** 2026-11-30T04:44:00Z  
-**Receipt hash:** `88657172c4631e620b95a209a44a4410f08fcffa82f25d19a6e68fc3d4597ddf`
+**Generated:** 2026-12-01T04:48:39Z  
+**Receipt hash:** `7d3adf756a3b9740fc5258480068fb66e8531aefdd6a42f32b407518322a839d`
 
 > One agent tries. Proof decides. The network evolves.
 

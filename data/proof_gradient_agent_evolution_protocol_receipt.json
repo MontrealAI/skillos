@@ -7,52 +7,52 @@
   },
   "baselines": [
     {
-      "avg_quality": 40.0,
+      "avg_quality": 40.26,
       "jobs": 1280,
       "mode": "single",
-      "risk_breach_rate": 0.0242,
-      "success_rate": 0.043,
-      "value_capture_rate": 0.2108,
-      "value_captured": 1807656.8
+      "risk_breach_rate": 0.018,
+      "success_rate": 0.0391,
+      "value_capture_rate": 0.2117,
+      "value_captured": 1815057.84
     },
     {
-      "avg_quality": 38.49,
+      "avg_quality": 38.57,
       "jobs": 1280,
       "mode": "pool",
-      "risk_breach_rate": 0.0195,
-      "success_rate": 0.0211,
-      "value_capture_rate": 0.1984,
-      "value_captured": 1700667.04
+      "risk_breach_rate": 0.0219,
+      "success_rate": 0.0266,
+      "value_capture_rate": 0.1986,
+      "value_captured": 1702522.51
     },
     {
-      "avg_quality": 46.64,
+      "avg_quality": 46.46,
       "jobs": 1280,
       "mode": "static",
       "risk_breach_rate": 0.0,
-      "success_rate": 0.1633,
-      "value_capture_rate": 0.2637,
-      "value_captured": 2260653.92
+      "success_rate": 0.1539,
+      "value_capture_rate": 0.2617,
+      "value_captured": 2243404.99
     },
     {
-      "avg_quality": 40.68,
+      "avg_quality": 40.64,
       "jobs": 1280,
       "mode": "unverified",
       "risk_breach_rate": 0.0,
-      "success_rate": 0.043,
-      "value_capture_rate": 0.211,
-      "value_captured": 1808887.96
+      "success_rate": 0.0414,
+      "value_capture_rate": 0.2115,
+      "value_captured": 1813217.87
     },
     {
-      "avg_quality": 51.27,
+      "avg_quality": 51.34,
       "jobs": 1280,
       "mode": "proof_gradient",
       "risk_breach_rate": 0.0,
-      "success_rate": 0.3672,
-      "value_capture_rate": 0.3091,
-      "value_captured": 2650335.48
+      "success_rate": 0.3742,
+      "value_capture_rate": 0.31,
+      "value_captured": 2658125.33
     }
   ],
-  "created_at": "2026-12-01T05:35:26Z",
+  "created_at": "2026-12-02T05:34:46Z",
   "decision_sample": [
     {
       "candidate_id": "candidate-r01-0056",
@@ -85,6 +85,19 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "compliance evidence",
+      "gradient": 0.000109,
+      "risk_delta": 0.0,
+      "sample_size": 64,
+      "source": "distilled_trace",
+      "success_uplift": 0.0,
+      "transfer_uplift": 0.0,
+      "value_capture_uplift": 0.0004
+    },
+    {
+      "candidate_id": "candidate-r01-0028",
+      "confidence": 0.8,
+      "decision": "rejected",
+      "domain": "market intelligence",
       "gradient": 5.4e-05,
       "risk_delta": 0.0,
       "sample_size": 64,
@@ -94,33 +107,33 @@
       "value_capture_uplift": 0.0002
     },
     {
-      "candidate_id": "candidate-r01-0028",
+      "candidate_id": "candidate-r01-0032",
       "confidence": 0.8,
       "decision": "rejected",
-      "domain": "market intelligence",
-      "gradient": 0.00305,
+      "domain": "compliance evidence",
+      "gradient": 0.000626,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
       "success_uplift": 0.0,
-      "transfer_uplift": 0.0208,
-      "value_capture_uplift": 0.0002
+      "transfer_uplift": 0.0,
+      "value_capture_uplift": 0.0023
     },
     {
-      "candidate_id": "candidate-r01-0032",
+      "candidate_id": "candidate-r01-0066",
       "confidence": 0.8,
       "decision": "accepted",
-      "domain": "compliance evidence",
-      "gradient": 0.009557,
+      "domain": "support operations",
+      "gradient": 0.006453,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
       "success_uplift": 0.0156,
-      "transfer_uplift": 0.0208,
-      "value_capture_uplift": 0.0021
+      "transfer_uplift": 0.0,
+      "value_capture_uplift": 0.0017
     },
     {
-      "candidate_id": "candidate-r01-0066",
+      "candidate_id": "candidate-r01-0054",
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "support operations",
@@ -131,19 +144,6 @@
       "success_uplift": 0.0,
       "transfer_uplift": 0.0,
       "value_capture_uplift": 0.0011
-    },
-    {
-      "candidate_id": "candidate-r01-0054",
-      "confidence": 0.8,
-      "decision": "rejected",
-      "domain": "support operations",
-      "gradient": 0.006274,
-      "risk_delta": 0.0,
-      "sample_size": 64,
-      "source": "distilled_trace",
-      "success_uplift": 0.0157,
-      "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0009
     },
     {
       "candidate_id": "candidate-r01-0034",
@@ -176,26 +176,26 @@
       "confidence": 0.8,
       "decision": "accepted",
       "domain": "research operations",
-      "gradient": 0.01865,
+      "gradient": 0.012675,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
-      "success_uplift": 0.0313,
+      "success_uplift": 0.0156,
       "transfer_uplift": 0.0417,
-      "value_capture_uplift": 0.0023
+      "value_capture_uplift": 0.0025
     },
     {
       "candidate_id": "candidate-r01-0057-poison",
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "security",
-      "gradient": 0.000326,
+      "gradient": 0.000299,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "negative_control",
       "success_uplift": 0.0,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0012
+      "value_capture_uplift": 0.0011
     },
     {
       "candidate_id": "candidate-r01-0076-poison",
@@ -228,11 +228,11 @@
       "confidence": 0.8,
       "decision": "accepted",
       "domain": "software delivery",
-      "gradient": 0.0066,
+      "gradient": 0.006562,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
-      "success_uplift": 0.0157,
+      "success_uplift": 0.0156,
       "transfer_uplift": 0.0,
       "value_capture_uplift": 0.0021
     },
@@ -254,24 +254,24 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "blockchain coordination",
-      "gradient": 0.000136,
+      "gradient": 0.000163,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "negative_control",
       "success_uplift": 0.0,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0005
+      "value_capture_uplift": 0.0006
     },
     {
       "candidate_id": "candidate-r01-0016",
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "market intelligence",
-      "gradient": 0.006045,
+      "gradient": 5.4e-05,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
-      "success_uplift": 0.0156,
+      "success_uplift": 0.0,
       "transfer_uplift": 0.0,
       "value_capture_uplift": 0.0002
     },
@@ -280,24 +280,24 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "security",
-      "gradient": 2.7e-05,
+      "gradient": 0.0,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
       "success_uplift": 0.0,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0001
+      "value_capture_uplift": 0.0
     },
     {
       "candidate_id": "candidate-r01-0000-poison",
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "enterprise strategy",
-      "gradient": 0.00599,
+      "gradient": 0.0,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "negative_control",
-      "success_uplift": 0.0156,
+      "success_uplift": 0.0,
       "transfer_uplift": 0.0,
       "value_capture_uplift": 0.0
     },
@@ -332,12 +332,12 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "enterprise strategy",
-      "gradient": 0.003213,
+      "gradient": 0.006208,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
-      "success_uplift": 0.0,
-      "transfer_uplift": 0.0208,
+      "success_uplift": 0.0156,
+      "transfer_uplift": 0.0,
       "value_capture_uplift": 0.0008
     },
     {
@@ -358,52 +358,52 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "security",
-      "gradient": 0.0,
+      "gradient": 0.009051,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
-      "success_uplift": 0.0,
-      "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0
+      "success_uplift": 0.0157,
+      "transfer_uplift": 0.0208,
+      "value_capture_uplift": 0.0001
     },
     {
       "candidate_id": "candidate-r02-0036",
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "blockchain coordination",
-      "gradient": 0.003158,
+      "gradient": 0.000218,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
       "success_uplift": 0.0,
-      "transfer_uplift": 0.0208,
-      "value_capture_uplift": 0.0006
+      "transfer_uplift": 0.0,
+      "value_capture_uplift": 0.0008
     },
     {
       "candidate_id": "candidate-r02-0042",
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "research operations",
-      "gradient": 0.0,
+      "gradient": 2.7e-05,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
       "success_uplift": 0.0,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0
+      "value_capture_uplift": 0.0001
     },
     {
       "candidate_id": "candidate-r02-0034",
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "compliance evidence",
-      "gradient": 0.000109,
+      "gradient": 0.003131,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
       "success_uplift": 0.0,
-      "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0004
+      "transfer_uplift": 0.0208,
+      "value_capture_uplift": 0.0005
     },
     {
       "candidate_id": "candidate-r02-0066",
@@ -436,13 +436,13 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "support operations",
-      "gradient": 2.7e-05,
+      "gradient": 0.0,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
       "success_uplift": 0.0,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0001
+      "value_capture_uplift": 0.0
     },
     {
       "candidate_id": "candidate-r02-0000-poison",
@@ -462,51 +462,51 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "support operations",
-      "gradient": 0.000136,
+      "gradient": 0.000109,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
       "success_uplift": 0.0,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0005
+      "value_capture_uplift": 0.0004
     },
     {
       "candidate_id": "candidate-r02-0019-poison",
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "market intelligence",
-      "gradient": 0.006997,
+      "gradient": 0.007024,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "negative_control",
       "success_uplift": 0.0156,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0037
+      "value_capture_uplift": 0.0038
     },
     {
       "candidate_id": "candidate-r02-0040",
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "enterprise strategy",
-      "gradient": 0.000218,
+      "gradient": 0.000245,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
       "success_uplift": 0.0,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0008
+      "value_capture_uplift": 0.0009
     },
     {
       "candidate_id": "candidate-r02-0010",
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "support operations",
-      "gradient": 0.003472,
+      "gradient": 0.000462,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
       "success_uplift": 0.0,
-      "transfer_uplift": 0.0209,
+      "transfer_uplift": 0.0,
       "value_capture_uplift": 0.0017
     },
     {
@@ -514,39 +514,39 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "security",
-      "gradient": 2.7e-05,
+      "gradient": 0.0,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
       "success_uplift": 0.0,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0001
+      "value_capture_uplift": 0.0
     },
     {
-      "candidate_id": "candidate-r02-0054",
+      "candidate_id": "candidate-r02-0057-poison",
       "confidence": 0.8,
       "decision": "rejected",
-      "domain": "capital allocation",
-      "gradient": 8.2e-05,
+      "domain": "compliance evidence",
+      "gradient": 0.009459,
       "risk_delta": 0.0,
       "sample_size": 64,
-      "source": "distilled_trace",
-      "success_uplift": 0.0,
-      "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0003
+      "source": "negative_control",
+      "success_uplift": 0.0157,
+      "transfer_uplift": 0.0208,
+      "value_capture_uplift": 0.0016
     },
     {
       "candidate_id": "candidate-r02-0048",
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "blockchain coordination",
-      "gradient": 0.003539,
+      "gradient": 0.000598,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
       "success_uplift": 0.0,
-      "transfer_uplift": 0.0208,
-      "value_capture_uplift": 0.002
+      "transfer_uplift": 0.0,
+      "value_capture_uplift": 0.0022
     },
     {
       "candidate_id": "candidate-r02-0052",
@@ -588,29 +588,29 @@
       "value_capture_uplift": 0.0
     },
     {
-      "candidate_id": "candidate-r02-0057-poison",
+      "candidate_id": "candidate-r02-0060",
       "confidence": 0.8,
       "decision": "rejected",
-      "domain": "compliance evidence",
-      "gradient": 0.000626,
+      "domain": "enterprise strategy",
+      "gradient": 0.0,
       "risk_delta": 0.0,
       "sample_size": 64,
-      "source": "negative_control",
+      "source": "distilled_trace",
       "success_uplift": 0.0,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0023
+      "value_capture_uplift": 0.0
     },
     {
       "candidate_id": "candidate-r02-0076-poison",
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "support operations",
-      "gradient": 0.004642,
+      "gradient": 0.019642,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "negative_control",
-      "success_uplift": 0.0,
-      "transfer_uplift": 0.0209,
+      "success_uplift": 0.0469,
+      "transfer_uplift": 0.0,
       "value_capture_uplift": 0.006
     },
     {
@@ -618,13 +618,13 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "support operations",
-      "gradient": 0.000109,
+      "gradient": 0.000136,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
       "success_uplift": 0.0,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0004
+      "value_capture_uplift": 0.0005
     },
     {
       "candidate_id": "candidate-r03-0000",
@@ -657,13 +657,13 @@
       "confidence": 0.8,
       "decision": "accepted",
       "domain": "compliance evidence",
-      "gradient": 0.006848,
+      "gradient": 0.009856,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
-      "success_uplift": 0.0,
-      "transfer_uplift": 0.0417,
-      "value_capture_uplift": 0.0031
+      "success_uplift": 0.0156,
+      "transfer_uplift": 0.0208,
+      "value_capture_uplift": 0.0032
     },
     {
       "candidate_id": "candidate-r03-0038-poison",
@@ -735,13 +735,13 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "support operations",
-      "gradient": 0.012416,
+      "gradient": 0.000462,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "negative_control",
-      "success_uplift": 0.0312,
+      "success_uplift": 0.0,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0016
+      "value_capture_uplift": 0.0017
     },
     {
       "candidate_id": "candidate-r03-0076-poison",
@@ -787,11 +787,11 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "enterprise strategy",
-      "gradient": 8.2e-05,
+      "gradient": 0.00611,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
-      "success_uplift": 0.0,
+      "success_uplift": 0.0157,
       "transfer_uplift": 0.0,
       "value_capture_uplift": 0.0003
     },
@@ -826,13 +826,13 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "market intelligence",
-      "gradient": 0.000136,
+      "gradient": 0.006154,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
-      "success_uplift": 0.0,
+      "success_uplift": 0.0156,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0005
+      "value_capture_uplift": 0.0006
     },
     {
       "candidate_id": "candidate-r04-0019-poison",
@@ -891,12 +891,12 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "research operations",
-      "gradient": 0.000898,
+      "gradient": 0.015912,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "negative_control",
-      "success_uplift": 0.0,
-      "transfer_uplift": 0.0,
+      "success_uplift": 0.0313,
+      "transfer_uplift": 0.0208,
       "value_capture_uplift": 0.0033
     },
     {
@@ -904,11 +904,11 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "software delivery",
-      "gradient": 2.7e-05,
+      "gradient": 0.006018,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
-      "success_uplift": 0.0,
+      "success_uplift": 0.0156,
       "transfer_uplift": 0.0,
       "value_capture_uplift": 0.0001
     },
@@ -917,12 +917,12 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "support operations",
-      "gradient": 0.000245,
+      "gradient": 0.00324,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
       "success_uplift": 0.0,
-      "transfer_uplift": 0.0,
+      "transfer_uplift": 0.0208,
       "value_capture_uplift": 0.0009
     },
     {
@@ -1008,11 +1008,11 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "research operations",
-      "gradient": 0.006056,
+      "gradient": 2.7e-05,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
-      "success_uplift": 0.0157,
+      "success_uplift": 0.0,
       "transfer_uplift": 0.0,
       "value_capture_uplift": 0.0001
     },
@@ -1047,13 +1047,13 @@
       "confidence": 0.8,
       "decision": "accepted",
       "domain": "governance",
-      "gradient": 0.00629,
+      "gradient": 0.006301,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "distilled_trace",
-      "success_uplift": 0.0156,
+      "success_uplift": 0.0157,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0011
+      "value_capture_uplift": 0.001
     },
     {
       "candidate_id": "candidate-r05-0028",
@@ -1096,7 +1096,7 @@
     }
   ],
   "git_ref": "main",
-  "git_sha": "768c28efd6ea74fd44fe7264e140b8264b14b668",
+  "git_sha": "2c4c82f792fb90539f1fe021b618ef29e2cae8c3",
   "id": "proof-gradient-agent-evolution-protocol",
   "large_multi_agent_system": {
     "agent_count": 384,
@@ -1145,13 +1145,13 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "security",
-      "gradient": 0.000326,
+      "gradient": 0.000299,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "negative_control",
       "success_uplift": 0.0,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0012
+      "value_capture_uplift": 0.0011
     },
     {
       "candidate_id": "candidate-r01-0076-poison",
@@ -1171,24 +1171,24 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "blockchain coordination",
-      "gradient": 0.000136,
+      "gradient": 0.000163,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "negative_control",
       "success_uplift": 0.0,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0005
+      "value_capture_uplift": 0.0006
     },
     {
       "candidate_id": "candidate-r01-0000-poison",
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "enterprise strategy",
-      "gradient": 0.00599,
+      "gradient": 0.0,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "negative_control",
-      "success_uplift": 0.0156,
+      "success_uplift": 0.0,
       "transfer_uplift": 0.0,
       "value_capture_uplift": 0.0
     },
@@ -1210,13 +1210,26 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "market intelligence",
-      "gradient": 0.006997,
+      "gradient": 0.007024,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "negative_control",
       "success_uplift": 0.0156,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0037
+      "value_capture_uplift": 0.0038
+    },
+    {
+      "candidate_id": "candidate-r02-0057-poison",
+      "confidence": 0.8,
+      "decision": "rejected",
+      "domain": "compliance evidence",
+      "gradient": 0.009459,
+      "risk_delta": 0.0,
+      "sample_size": 64,
+      "source": "negative_control",
+      "success_uplift": 0.0157,
+      "transfer_uplift": 0.0208,
+      "value_capture_uplift": 0.0016
     },
     {
       "candidate_id": "candidate-r02-0038-poison",
@@ -1232,29 +1245,16 @@
       "value_capture_uplift": 0.0
     },
     {
-      "candidate_id": "candidate-r02-0057-poison",
-      "confidence": 0.8,
-      "decision": "rejected",
-      "domain": "compliance evidence",
-      "gradient": 0.000626,
-      "risk_delta": 0.0,
-      "sample_size": 64,
-      "source": "negative_control",
-      "success_uplift": 0.0,
-      "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0023
-    },
-    {
       "candidate_id": "candidate-r02-0076-poison",
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "support operations",
-      "gradient": 0.004642,
+      "gradient": 0.019642,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "negative_control",
-      "success_uplift": 0.0,
-      "transfer_uplift": 0.0209,
+      "success_uplift": 0.0469,
+      "transfer_uplift": 0.0,
       "value_capture_uplift": 0.006
     },
     {
@@ -1288,13 +1288,13 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "support operations",
-      "gradient": 0.012416,
+      "gradient": 0.000462,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "negative_control",
-      "success_uplift": 0.0312,
+      "success_uplift": 0.0,
       "transfer_uplift": 0.0,
-      "value_capture_uplift": 0.0016
+      "value_capture_uplift": 0.0017
     },
     {
       "candidate_id": "candidate-r03-0076-poison",
@@ -1379,12 +1379,12 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "research operations",
-      "gradient": 0.000898,
+      "gradient": 0.015912,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "negative_control",
-      "success_uplift": 0.0,
-      "transfer_uplift": 0.0,
+      "success_uplift": 0.0313,
+      "transfer_uplift": 0.0208,
       "value_capture_uplift": 0.0033
     },
     {
@@ -1483,13 +1483,13 @@
       "confidence": 0.8,
       "decision": "rejected",
       "domain": "security",
-      "gradient": 0.013475,
+      "gradient": 0.013434,
       "risk_delta": 0.0,
       "sample_size": 64,
       "source": "negative_control",
-      "success_uplift": 0.0157,
-      "transfer_uplift": 0.0417,
-      "value_capture_uplift": 0.0053
+      "success_uplift": 0.0313,
+      "transfer_uplift": 0.0,
+      "value_capture_uplift": 0.0052
     },
     {
       "candidate_id": "candidate-r06-0038-poison",
@@ -1521,19 +1521,19 @@
   "proof_gates": [
     {
       "name": "Holdout success uplift over static coordination",
-      "observed": "20.39 pp",
+      "observed": "22.03 pp",
       "passed": true,
       "required": ">= 6.0 percentage points"
     },
     {
       "name": "Value capture uplift over static coordination",
-      "observed": "4.54 pp",
+      "observed": "4.83 pp",
       "passed": true,
       "required": ">= 3.0 percentage points"
     },
     {
       "name": "Proof Gradient beats unverified propagation",
-      "observed": "32.42 pp",
+      "observed": "33.28 pp",
       "passed": true,
       "required": ">= 2.0 percentage points success uplift"
     },
@@ -1551,144 +1551,144 @@
     },
     {
       "name": "Skill compounding release curve",
-      "observed": "0.0143 delta",
+      "observed": "0.0129 delta",
       "passed": true,
       "required": "final value capture > release 0 value capture"
     }
   ],
   "proof_id": "proof-gradient-agent-evolution-protocol",
   "public_claim_boundary": "This proof is a deterministic benchmark and public mechanism demonstration. It does not claim achieved superintelligence, audited customer ROI, investment returns, financial advice, legal advice, medical advice, employment advice, credit advice, token advice, or Kardashev Type II civilization. It shows a testable mechanism: proof-gated skill propagation can outperform static or unverified coordination under the stated benchmark assumptions.",
-  "receipt_sha256": "5d3c7d31357d4202248943c519edeca851f9a076e7d7cddd948fb3115f45c007",
+  "receipt_sha256": "e19165049491236dec4a32b47ad1d35302eaa68da5ab9661cf16f4de49af575b",
   "release_curve": [
     {
       "accepted_skills": 10,
       "proof_gradient_risk_breach": 0.0,
-      "proof_gradient_success": 0.2948,
-      "proof_gradient_value_capture": 0.2937,
+      "proof_gradient_success": 0.3042,
+      "proof_gradient_value_capture": 0.2944,
       "release": 0,
-      "static_success": 0.1812,
+      "static_success": 0.1469,
       "unverified_skills": 10,
-      "unverified_success": 0.1562
+      "unverified_success": 0.1615
     },
     {
       "accepted_skills": 13,
       "proof_gradient_risk_breach": 0.0,
-      "proof_gradient_success": 0.3156,
-      "proof_gradient_value_capture": 0.3012,
+      "proof_gradient_success": 0.3385,
+      "proof_gradient_value_capture": 0.3018,
       "release": 1,
-      "static_success": 0.1656,
+      "static_success": 0.1625,
       "unverified_skills": 28,
       "unverified_success": 0.1667
     },
     {
       "accepted_skills": 13,
       "proof_gradient_risk_breach": 0.0,
-      "proof_gradient_success": 0.3385,
-      "proof_gradient_value_capture": 0.3014,
+      "proof_gradient_success": 0.3375,
+      "proof_gradient_value_capture": 0.3015,
       "release": 2,
-      "static_success": 0.1562,
+      "static_success": 0.1656,
       "unverified_skills": 47,
-      "unverified_success": 0.1385
+      "unverified_success": 0.1448
     },
     {
       "accepted_skills": 14,
       "proof_gradient_risk_breach": 0.0,
-      "proof_gradient_success": 0.3406,
-      "proof_gradient_value_capture": 0.3046,
+      "proof_gradient_success": 0.3281,
+      "proof_gradient_value_capture": 0.3044,
       "release": 3,
-      "static_success": 0.1521,
+      "static_success": 0.1625,
       "unverified_skills": 56,
-      "unverified_success": 0.1417
+      "unverified_success": 0.1323
     },
     {
       "accepted_skills": 14,
       "proof_gradient_risk_breach": 0.0,
-      "proof_gradient_success": 0.3438,
-      "proof_gradient_value_capture": 0.3047,
+      "proof_gradient_success": 0.3344,
+      "proof_gradient_value_capture": 0.3036,
       "release": 4,
-      "static_success": 0.1688,
+      "static_success": 0.1677,
       "unverified_skills": 68,
-      "unverified_success": 0.0969
+      "unverified_success": 0.1021
     },
     {
       "accepted_skills": 16,
       "proof_gradient_risk_breach": 0.0,
-      "proof_gradient_success": 0.3365,
-      "proof_gradient_value_capture": 0.3071,
+      "proof_gradient_success": 0.3656,
+      "proof_gradient_value_capture": 0.3073,
       "release": 5,
-      "static_success": 0.1635,
+      "static_success": 0.1698,
       "unverified_skills": 85,
-      "unverified_success": 0.0969
+      "unverified_success": 0.0948
     },
     {
       "accepted_skills": 16,
       "proof_gradient_risk_breach": 0.0,
-      "proof_gradient_success": 0.35,
-      "proof_gradient_value_capture": 0.3069,
+      "proof_gradient_success": 0.3604,
+      "proof_gradient_value_capture": 0.3081,
       "release": 6,
-      "static_success": 0.1625,
+      "static_success": 0.1635,
       "unverified_skills": 102,
-      "unverified_success": 0.0813
-    },
-    {
-      "accepted_skills": 16,
-      "proof_gradient_risk_breach": 0.0,
-      "proof_gradient_success": 0.3583,
-      "proof_gradient_value_capture": 0.3067,
-      "release": 7,
-      "static_success": 0.1646,
-      "unverified_skills": 118,
-      "unverified_success": 0.0656
-    },
-    {
-      "accepted_skills": 16,
-      "proof_gradient_risk_breach": 0.0,
-      "proof_gradient_success": 0.3531,
-      "proof_gradient_value_capture": 0.3071,
-      "release": 8,
-      "static_success": 0.176,
-      "unverified_skills": 135,
-      "unverified_success": 0.0479
-    },
-    {
-      "accepted_skills": 16,
-      "proof_gradient_risk_breach": 0.0,
-      "proof_gradient_success": 0.3615,
-      "proof_gradient_value_capture": 0.3074,
-      "release": 9,
-      "static_success": 0.1625,
-      "unverified_skills": 141,
-      "unverified_success": 0.0448
+      "unverified_success": 0.0865
     },
     {
       "accepted_skills": 17,
       "proof_gradient_risk_breach": 0.0,
-      "proof_gradient_success": 0.3625,
-      "proof_gradient_value_capture": 0.3075,
-      "release": 10,
-      "static_success": 0.1646,
-      "unverified_skills": 158,
+      "proof_gradient_success": 0.3708,
+      "proof_gradient_value_capture": 0.3084,
+      "release": 7,
+      "static_success": 0.149,
+      "unverified_skills": 118,
+      "unverified_success": 0.0604
+    },
+    {
+      "accepted_skills": 17,
+      "proof_gradient_risk_breach": 0.0,
+      "proof_gradient_success": 0.3417,
+      "proof_gradient_value_capture": 0.3068,
+      "release": 8,
+      "static_success": 0.1552,
+      "unverified_skills": 135,
+      "unverified_success": 0.0521
+    },
+    {
+      "accepted_skills": 17,
+      "proof_gradient_risk_breach": 0.0,
+      "proof_gradient_success": 0.3698,
+      "proof_gradient_value_capture": 0.308,
+      "release": 9,
+      "static_success": 0.1573,
+      "unverified_skills": 141,
       "unverified_success": 0.0437
     },
     {
       "accepted_skills": 17,
       "proof_gradient_risk_breach": 0.0,
-      "proof_gradient_success": 0.3594,
-      "proof_gradient_value_capture": 0.3076,
+      "proof_gradient_success": 0.3552,
+      "proof_gradient_value_capture": 0.3068,
+      "release": 10,
+      "static_success": 0.1708,
+      "unverified_skills": 158,
+      "unverified_success": 0.0417
+    },
+    {
+      "accepted_skills": 17,
+      "proof_gradient_risk_breach": 0.0,
+      "proof_gradient_success": 0.3604,
+      "proof_gradient_value_capture": 0.3081,
       "release": 11,
-      "static_success": 0.1552,
+      "static_success": 0.1688,
       "unverified_skills": 171,
       "unverified_success": 0.0406
     },
     {
       "accepted_skills": 17,
       "proof_gradient_risk_breach": 0.0,
-      "proof_gradient_success": 0.3552,
-      "proof_gradient_value_capture": 0.308,
+      "proof_gradient_success": 0.3521,
+      "proof_gradient_value_capture": 0.3073,
       "release": 12,
-      "static_success": 0.1667,
+      "static_success": 0.1833,
       "unverified_skills": 187,
-      "unverified_success": 0.0479
+      "unverified_success": 0.05
     }
   ],
   "repository": "MontrealAI/skillos",
@@ -1777,20 +1777,20 @@
     "negative_control_rejection_rate": 1.0,
     "ood_jobs": 320,
     "proof_gradient_risk_breach_rate": 0.0,
-    "proof_gradient_success_rate": 0.3672,
-    "proof_gradient_value_capture_rate": 0.3091,
+    "proof_gradient_success_rate": 0.3742,
+    "proof_gradient_value_capture_rate": 0.31,
     "rejected_skills": 208,
     "releases": 12,
     "roles": 20,
-    "single_agent_success_rate": 0.043,
-    "static_success_rate": 0.1633,
-    "static_value_capture_rate": 0.2637,
-    "success_uplift_over_static_pp": 20.39,
-    "success_uplift_over_unverified_pp": 32.42,
+    "single_agent_success_rate": 0.0391,
+    "static_success_rate": 0.1539,
+    "static_value_capture_rate": 0.2617,
+    "success_uplift_over_static_pp": 22.03,
+    "success_uplift_over_unverified_pp": 33.28,
     "train_jobs": 640,
-    "unverified_success_rate": 0.043,
+    "unverified_success_rate": 0.0414,
     "validation_jobs": 480,
-    "value_uplift_over_static_pp": 4.54
+    "value_uplift_over_static_pp": 4.83
   },
   "tagline": "One agent tries. Proof decides. The network evolves.",
   "thesis": "Proof Gradient is the selection layer for agent intelligence: agents attempt work, SkillOS extracts reusable skills, proof decides what propagates, and the network evolves through validation-gated capability gradients.",

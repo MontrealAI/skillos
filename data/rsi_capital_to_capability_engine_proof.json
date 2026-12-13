@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T14:23:07Z",
+  "generated_at_utc": "2026-12-13T14:25:24Z",
   "status": "PASSED_AUTONOMOUS_RSI_CAPITAL_TO_CAPABILITY_ENGINE_PROOF",
   "proved": true,
   "proof_type": "fully autonomous recursive self-improvement capital-to-capability engine benchmark",
@@ -1020,9 +1020,9 @@
   "decision_cycle_reduction_vs_single_agent_percent": 99.5,
   "benchmark_implied_value_captured_over_single_agent_usd": 94755510849.57,
   "receipts": {
-    "generated_at_utc": "2026-12-12T14:23:07Z",
-    "commit_sha": "750cfd608756100a89b9091de7fdd0c476d09432",
-    "run_url": "https://github.com/MontrealAI/skillos/actions/runs/48985065280",
+    "generated_at_utc": "2026-12-13T14:25:24Z",
+    "commit_sha": "c40b1eec4ea1281003023c01031841014bf61193",
+    "run_url": "https://github.com/MontrealAI/skillos/actions/runs/49121035554",
     "repository": "MontrealAI/skillos",
     "workflow": "Autonomous RSI Capital-to-Capability Engine Proof",
     "seed": 20260530,

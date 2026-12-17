@@ -91,11 +91,11 @@ training failures → coordination lessons → candidate capital-to-capability p
 
 ## Proof receipts
 
-- Commit SHA: `07ced7b27ac54b52070aaf12943dc330d6767dc8`
-- GitHub Actions run: `https://github.com/MontrealAI/skillos/actions/runs/49818439328`
+- Commit SHA: `7e166f6efc19b090ef3dbcf25b70904e2f174086`
+- GitHub Actions run: `https://github.com/MontrealAI/skillos/actions/runs/50074366459`
 - Benchmark seed: `20260530`
 - Source SHA-256: `8ded046916510bc50f429d7568318ae182780f1d4ad2d46ee102838fcdb0d8e9`
-- Generated at UTC: `2026-12-16T14:21:23Z`
+- Generated at UTC: `2026-12-17T14:21:04Z`
 
 ## Pre-registered proof gates
 

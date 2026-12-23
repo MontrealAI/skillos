@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T14:20:23Z",
+  "generated_at_utc": "2026-12-23T14:22:29Z",
   "status": "PASSED_AUTONOMOUS_RSI_CAPITAL_TO_CAPABILITY_COMMAND_CENTER_V17_PROOF",
   "proved": true,
   "proof_type": "adversarial capital-to-capability command center proof with recursive self-improvement and large-scale specialist-agent coordination",
@@ -191,10 +191,10 @@
   },
   "proof_receipts": {
     "repository": "MontrealAI/skillos",
-    "commit_sha": "89cc290732f7420296237003adbd1df44895b128",
+    "commit_sha": "fbaefde19f586b5e9f1f7c197bdb5d2f56dd849d",
     "workflow": "Autonomous RSI Capital-to-Capability Command Center v17 Proof",
-    "run_id": "51080265220",
-    "run_url": "https://github.com/MontrealAI/skillos/actions/runs/51080265220",
+    "run_id": "51354366292",
+    "run_url": "https://github.com/MontrealAI/skillos/actions/runs/51354366292",
     "ref": "main"
   },
   "train_count": 640,

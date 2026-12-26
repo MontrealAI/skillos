@@ -642,7 +642,7 @@
     "candidate_protocol_strategies_per_case": 21,
     "frontier_correct_rate": 0.94482421875,
     "github_repository": "MontrealAI/skillos",
-    "github_sha": "df8ae0265d7f09e574027be6fe28c9d8d613ea20",
+    "github_sha": "c0195c9b55daf51a106e79b00683dc085b388c2e",
     "holdout_value_capture": 0.9990703123366625,
     "locked_holdout_cases": 2048,
     "proof_name": "Autonomous RSI AI-First Blockchain Capital Machine Proof",
@@ -650,7 +650,7 @@
     "regimes": 18,
     "risk_breach_rate": 0.0,
     "rsi_release_cycles": 14,
-    "run_timestamp_utc": "2026-12-26T08:43:44Z",
+    "run_timestamp_utc": "2026-12-26T16:43:46Z",
     "seed": 2026053108,
     "slug": "rsi-ai-first-blockchain-capital-machine-proof",
     "specialist_roles": 8192,
@@ -706,7 +706,7 @@
     "required_human_review": false,
     "required_negative_controls_fail": true
   },
-  "protocol_fingerprint": "86c8e2ffb5e7f1d7159d226177c0cb641c7e7d1d69d78c50a02108b9e1c9c322",
+  "protocol_fingerprint": "82857611d21b05566d600f2e1212d05af0e6a7131de7c5b87da7e7e2a47fb6b4",
   "public_safety_note": "This is a deterministic benchmark proof, not live protocol revenue, token advice, investment advice, a claim of achieved superintelligence, or a claim of Kardashev Type II civilization.",
   "regimes": [
     "agent-native payment settlement",

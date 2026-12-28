@@ -176,10 +176,10 @@ training failures → adversarial coordination lessons → candidate capital-to-
 - **proof version:** `v16.0`
 - **workflow:** `Autonomous RSI Adversarial Capability Command Center Proof`
 - **repository:** `MontrealAI/skillos`
-- **commit sha:** `2e0749868187c6ed71cb85ec4e9c06baf55790c5`
-- **run id:** `50314321641`
-- **run url:** `https://github.com/MontrealAI/skillos/actions/runs/50314321641`
-- **generated at utc:** `2026-12-18T14:22:39Z`
+- **commit sha:** `a8a7f266b9b03c1bb3dd037da6180627692d2c14`
+- **run id:** `52314238667`
+- **run url:** `https://github.com/MontrealAI/skillos/actions/runs/52314238667`
+- **generated at utc:** `2026-12-28T14:22:51Z`
 - **benchmark seed:** `20260530`
 
 ## Boundary

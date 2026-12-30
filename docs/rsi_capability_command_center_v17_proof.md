@@ -125,11 +125,11 @@ The final system uses required-role quorum, specialist consensus, risk-gated pro
 ## Proof receipts
 
 - Repository: `MontrealAI/skillos`
-- Commit SHA: `6daff8fc8d6eb2e52fd06d18a0458d2f6d5c9a0a`
+- Commit SHA: `10983c346697101e759f9da0a44f4127d5488e33`
 - Workflow: `Autonomous RSI Capital-to-Capability Command Center v17 Proof`
-- Run URL: `https://github.com/MontrealAI/skillos/actions/runs/52539641376`
+- Run URL: `https://github.com/MontrealAI/skillos/actions/runs/52768623944`
 - Benchmark seed: `20260530`
-- Generated at: `2026-12-29T14:18:44Z`
+- Generated at: `2026-12-30T14:20:13Z`
 
 ## Boundary
 

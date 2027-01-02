@@ -3,8 +3,8 @@
 GoalOS gives Direction. PlanOS gives Strategy. SkillOS gives Capability. Proof Gradient gives Evolution.
 ## Executive result
 Status: **PASSED**
-Agents: **384** · Roles: **20** · Releases: **12** · Accepted skills: **4**
-Proof Gradient holdout success: **0.3289** · Static coordination: **0.1695** · Unverified propagation: **0.0414**
+Agents: **384** · Roles: **20** · Releases: **12** · Accepted skills: **7**
+Proof Gradient holdout success: **0.3711** · Static coordination: **0.1602** · Unverified propagation: **0.0437**
 ## Mechanism
 ```text
 attempt
@@ -16,20 +16,20 @@ attempt
 → better attempt
 ```
 ## Proof gates
-- ✅ **Holdout success uplift over static coordination** — required >= 6.0 percentage points; observed 15.94 pp
-- ✅ **Value capture uplift over static coordination** — required >= 3.0 percentage points; observed 4.06 pp
-- ✅ **Proof Gradient beats unverified propagation** — required >= 2.0 percentage points success uplift; observed 28.75 pp
+- ✅ **Holdout success uplift over static coordination** — required >= 6.0 percentage points; observed 21.09 pp
+- ✅ **Value capture uplift over static coordination** — required >= 3.0 percentage points; observed 4.73 pp
+- ✅ **Proof Gradient beats unverified propagation** — required >= 2.0 percentage points success uplift; observed 32.74 pp
 - ✅ **Risk breach ceiling** — required <= 7.5%; observed 0.00%
 - ✅ **Negative-control rejection** — required >= 95% rejected; observed 100.00%
-- ✅ **Skill compounding release curve** — required final value capture > release 0 value capture; observed 0.0085 delta
+- ✅ **Skill compounding release curve** — required final value capture > release 0 value capture; observed 0.0112 delta
 ## Baselines
 | Mode | Success | Quality | Risk breach | Value capture |
 |---|---:|---:|---:|---:|
-| single | 3.28% | 40.07 | 1.02% | 21.32% |
-| pool | 2.58% | 38.46 | 1.80% | 19.93% |
-| static | 16.95% | 46.56 | 0.00% | 26.27% |
-| unverified | 4.14% | 40.69 | 0.00% | 21.07% |
-| proof_gradient | 32.89% | 50.68 | 0.00% | 30.33% |
+| single | 2.97% | 40.02 | 2.66% | 21.03% |
+| pool | 2.81% | 38.56 | 1.80% | 20.03% |
+| static | 16.02% | 46.34 | 0.00% | 26.14% |
+| unverified | 4.37% | 40.80 | 0.00% | 21.22% |
+| proof_gradient | 37.11% | 51.24 | 0.00% | 30.87% |
 
 ## Skills Used
 ### Attempt Trace Capture
